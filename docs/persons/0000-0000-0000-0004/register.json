@@ -1,0 +1,26 @@
+[
+  {
+    "Certificate ID": "1970-013",
+    "Certificate Link": "https://codecheck.org.uk/testing-dev-register/1970-013/",
+    "Repository": "github::sampleorg/DUMMY-nlp-pipeline",
+    "Report": "https://doi.org/10.5281/zenodo.FAKE-1970-013",
+    "Title": "FAKE Dummy NLP pipeline",
+    "Work reference": "https://doi.org/10.5555/FAKE-1970-013",
+    "Type": "journal",
+    "Venue": "FAKE PeerJ Computer Science",
+    "Check date": "1970-04-01",
+    "Role": "author"
+  },
+  {
+    "Certificate ID": "1970-013",
+    "Certificate Link": "https://codecheck.org.uk/testing-dev-register/1970-013/",
+    "Repository": "github::sampleorg/DUMMY-nlp-pipeline",
+    "Report": "https://doi.org/10.5281/zenodo.FAKE-1970-013",
+    "Title": "FAKE Dummy NLP pipeline",
+    "Work reference": "https://doi.org/10.5555/FAKE-1970-013",
+    "Type": "journal",
+    "Venue": "FAKE PeerJ Computer Science",
+    "Check date": "1970-04-01",
+    "Role": "author"
+  }
+]

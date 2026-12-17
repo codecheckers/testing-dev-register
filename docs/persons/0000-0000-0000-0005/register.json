@@ -1,0 +1,14 @@
+[
+  {
+    "Certificate ID": "1970-005",
+    "Certificate Link": "https://codecheck.org.uk/testing-dev-register/1970-005/",
+    "Repository": "github::testdev/DEMO-climate-simulation",
+    "Report": "https://doi.org/10.5281/zenodo.FAKE-1970-005",
+    "Title": "FAKE Demo climate simulation",
+    "Work reference": "https://doi.org/10.5555/FAKE-1970-005",
+    "Type": "community",
+    "Venue": "fake-preprint",
+    "Check date": "1970-05-01",
+    "Role": "codechecker"
+  }
+]
